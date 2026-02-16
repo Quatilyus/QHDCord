@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    - name: QHDcord Support Server
+      url: https://equicord.org/discord
+      about: If you need help regarding QHDcord, please join our support server!
+    - name: QHDcord Installer
+      url: https://github.com/QHDcord/Equilotl
+      about: You can find the QHDcord Installer here
